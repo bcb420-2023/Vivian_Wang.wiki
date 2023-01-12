@@ -1,5 +1,8 @@
 Welcome to the Vivian_Wang wiki!
 
-**Vivian Wang** <br>
-4th-year Bioinformatics & Computational Biology student <br>
-vivianc.wang@mail.utoronto.ca
+Hi! I'm Vivian, a 4th-year Bioinformatics & Computational Biology specialist and Equity Studies minor. <br>
+Contact: vivianc.wang@mail.utoronto.ca
+
+# Journal
+
+# Insights!
