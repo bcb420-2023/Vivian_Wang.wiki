@@ -13,7 +13,7 @@
 * Added links to my wiki and repo to main Student Wiki page.
 * Downloaded and installed Docker. Created an account.
 * Pulled image from bcb420 Dockerfile using the command:
-`docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022`
+`docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023`
 
 ## Results
 * risserlin/bcb420-base-image now in local Docker repo.
