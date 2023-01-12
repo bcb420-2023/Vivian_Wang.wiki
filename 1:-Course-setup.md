@@ -1,5 +1,6 @@
-## Objective
-Set up my repository in the bcb420-2023 github organization, then set up Student Wiki.
+## Objectives
+* Set up my repository in the bcb420-2023 github organization, then set up Student Wiki.
+* Set up Docker.
 
 ## Duration
 **Estimated duration:** 1.5 hr | **Actual duration:*2* <br>
