@@ -4,5 +4,5 @@ Hi! I'm Vivian, a 4th-year Bioinformatics & Computational Biology specialist and
 Contact: vivianc.wang@mail.utoronto.ca
 
 # Journal
-
+* [1: Course setup](https://github.com/bcb420-2023/Vivian_Wang/wiki/1:-Course-setup)
 # Insights!
