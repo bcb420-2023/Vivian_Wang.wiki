@@ -3,8 +3,8 @@
 * Set up Docker.
 
 ## Duration
-**Estimated duration:** 1.5 hr | **Actual duration:*2* <br>
-**Date started:** 1/07/23 | **Date completed:*1/12/23*
+**Time estimated:** 1.5 hr | **Time taken:** 2 hr <br>
+**Date started:** 1/07/23 | **Date completed:** 1/12/23
 
 ## Procedure
 * Submitted issue in the Student Wiki repo to request to be added to the organization. Accepted invitations.
