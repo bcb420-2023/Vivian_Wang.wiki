@@ -4,9 +4,11 @@ Hi! I'm Vivian, a 4th-year Bioinformatics & Computational Biology specialist and
 Contact: vivianc.wang@mail.utoronto.ca
 
 # Journal
-## 1 Course setup
+## 1: Course setup
 * [1.1 Course setup](https://github.com/bcb420-2023/Vivian_Wang/wiki/1.1-Course-setup)
 * [1.2 R basics](https://github.com/bcb420-2023/Vivian_Wang/wiki/1.2-R-basics)
 * [1.3 Docker image](https://github.com/bcb420-2023/Vivian_Wang/wiki/1.3-Docker-image)
+## 2: Assignment 1
+* [2.1 Expression data selection](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.1-Expression-data-selection)
 
 # Insights!
