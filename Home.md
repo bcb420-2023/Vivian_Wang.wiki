@@ -11,5 +11,7 @@ Contact: vivianc.wang@mail.utoronto.ca
 ## 2: Assignment 1 - Dataset selection + initial processing
 * [2.1 Expression data selection](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.1-Expression-data-selection)
 * [2.2 Initial processing](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.2-Initial-processing)
+## 3: Assignment 2 - Differential gene expression + preliminary ORA
+* [3.1 Annotation sources](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources)
 
 # Insights!
