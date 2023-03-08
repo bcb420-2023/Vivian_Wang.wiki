@@ -13,5 +13,6 @@ Contact: vivianc.wang@mail.utoronto.ca
 * [2.2 Initial processing](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.2-Initial-processing) (Assignment 1)
 ## 3: Differential gene expression + preliminary ORA
 * [3.1 Annotation sources](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources) (homework)
+* [3.2 G:Profiler](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.2-G:Profiler) (homework)
 
 # Insights!
