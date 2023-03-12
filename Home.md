@@ -10,9 +10,10 @@ Contact: vivianc.wang@mail.utoronto.ca
 * [1.3 Docker image](https://github.com/bcb420-2023/Vivian_Wang/wiki/1.3-Docker-image) (homework)
 ## 2: Dataset selection + initial processing
 * [2.1 Expression data selection](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.1-Expression-data-selection)
-* [2.2 Initial processing](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.2-Initial-processing) (Assignment 1)
+* [2.2 Assignment 1 - Initial processing](https://github.com/bcb420-2023/Vivian_Wang/wiki/2.2-Initial-processing)
 ## 3: Differential gene expression + preliminary ORA
 * [3.1 Annotation sources](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources) (homework)
 * [3.2 G:Profiler](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.2-G:Profiler) (homework)
+* [3.3 Assignment 2 - Differential gene expression + preliminary ORA](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.3-Differential-gene-expression-and-preliminary-ORA) 
 
 # Insights!
