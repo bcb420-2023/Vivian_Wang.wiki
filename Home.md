@@ -15,5 +15,8 @@ Contact: vivianc.wang@mail.utoronto.ca
 * [3.1 Annotation sources](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources) (homework)
 * [3.2 G:Profiler](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.2-G:Profiler) (homework)
 * [3.3 Assignment 2 - Differential gene expression + preliminary ORA](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.3-Differential-gene-expression-and-preliminary-ORA) 
+## 4: Pathway and network analysis
+* [4.1 GSEA](https://github.com/bcb420-2023/Vivian_Wang/wiki/4.1-GSEA) (homework)
 
 # Insights!
+[Insights! page](https://github.com/bcb420-2023/Vivian_Wang/wiki/Insights!)
