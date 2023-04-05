@@ -17,6 +17,7 @@ Contact: vivianc.wang@mail.utoronto.ca
 * [3.3 Assignment 2 - Differential gene expression + preliminary ORA](https://github.com/bcb420-2023/Vivian_Wang/wiki/3.3-Differential-gene-expression-and-preliminary-ORA) 
 ## 4: Pathway and network analysis
 * [4.1 GSEA](https://github.com/bcb420-2023/Vivian_Wang/wiki/4.1-GSEA) (homework)
+* [4.2 Assignment 3 - Pathway and network analysis](https://github.com/bcb420-2023/Vivian_Wang/wiki/4.2-Pathway-and-network-analysis)
 
 # Insights!
 [Insights! page](https://github.com/bcb420-2023/Vivian_Wang/wiki/Insights!)
