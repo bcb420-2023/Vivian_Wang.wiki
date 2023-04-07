@@ -6,5 +6,8 @@ Over the course of the term, we have learned to use several different kinds of b
 
 At the same time, the volume of resources available online can be a bit overwhelming. If I had tried to learn gene expression analysis on my own using the Internet, I probably would have had a harder time trying to figure out which specific tools to use and even which guides/tutorials to follow. 
 
+## Gene expression analysis
+As a follow-up to my last entry, the lectures and assignments also highlighted for me the variety of methods that can be used to conduct gene expression analysis. Even just for one category of data (like bulk RNA-seq), there are many different directions we can take to try to understand the data and draw conclusions from it. And within a particular process such as data normalization, there are often multiple techniques to achieve our goal, and these may lead to differing outcomes. For a more extensive analysis I think it would be a good idea to use multiple approaches and tools in order to see how they affect the results, and benchmark for the highest quality data, although that may be difficult to assess as well.
+
 ## Docker
 This course introduced me to Docker and its main advantages. While we mostly used the same container throughout the semester, I think using the bcb420 base image has been extremely helpful and convenient for working on R assignments. I can imagine how Docker could be more obviously useful for developing larger, more complex applications, especially those that involve collaboration.  
